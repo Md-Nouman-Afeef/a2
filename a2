@@ -1,0 +1,396 @@
+<?xml version="1.0" encoding="utf-8"?>-->
+<!--<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"-->
+<!--    xmlns:app="http://schemas.android.com/apk/res-auto"-->
+<!--    xmlns:tools="http://schemas.android.com/tools"-->
+<!--    android:id="@+id/main"-->
+<!--    android:layout_width="match_parent"-->
+<!--    android:layout_height="match_parent"-->
+<!--    tools:context=".MainActivity"-->
+<!--    tools:layout_editor_absoluteX="206dp"-->
+<!--    tools:layout_editor_absoluteY="0dp">-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bdiv"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="/"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.424"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.824" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bmulti"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="*"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.735"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.824" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bcl"-->
+<!--        android:layout_width="101dp"-->
+<!--        android:layout_height="43dp"-->
+<!--        android:text="clear"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.445"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.934" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bminus"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="-"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.824" />-->
+
+<!--    <TextView-->
+<!--        android:layout_width="226dp"-->
+<!--        android:layout_height="44dp"-->
+<!--        android:text="simple calculator"-->
+<!--        android:textAlignment="center"-->
+<!--        android:textAllCaps="true"-->
+<!--        android:textColor="#715B13"-->
+<!--        android:textSize="20sp"-->
+<!--        android:textStyle="bold"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.448"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.055" />-->
+
+<!--    <TextView-->
+<!--        android:id="@+id/textView"-->
+<!--        android:layout_width="89dp"-->
+<!--        android:layout_height="36dp"-->
+<!--        android:text="Result"-->
+<!--        android:textAlignment="center"-->
+<!--        android:textSize="20sp"-->
+<!--        android:textStyle="bold"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.102"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.205" />-->
+
+<!--    <EditText-->
+<!--        android:id="@+id/ET_Result"-->
+<!--        android:layout_width="wrap_content"-->
+<!--        android:layout_height="wrap_content"-->
+<!--        android:ems="10"-->
+<!--        android:inputType="numberDecimal|numberSigned"-->
+<!--        android:hint="Enter Number"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.721"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.193" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b1"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="1"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.383" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bdot"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="."-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.926" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/bplus"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="+"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.735"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.717" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b9"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="9"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.735"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.603" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b0"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="0"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.717" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/beql"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="="-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.424"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.717" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b8"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="8"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.424"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.603" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b2"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="2"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.424"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.383" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b3"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="3"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.735"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.383" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b4"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="4"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b5"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="5"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.424"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b6"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="6"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.735"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent" />-->
+
+<!--    <Button-->
+<!--        android:id="@+id/b7"-->
+<!--        android:layout_width="67dp"-->
+<!--        android:layout_height="37dp"-->
+<!--        android:text="7"-->
+<!--        app:layout_constraintBottom_toBottomOf="parent"-->
+<!--        app:layout_constraintEnd_toEndOf="parent"-->
+<!--        app:layout_constraintHorizontal_bias="0.127"-->
+<!--        app:layout_constraintStart_toStartOf="parent"-->
+<!--        app:layout_constraintTop_toTopOf="parent"-->
+<!--        app:layout_constraintVertical_bias="0.603" />-->
+
+<!--</androidx.constraintlayout.widget.ConstraintLayout>
+
+
+
+
+//
+//package com.example.lab2;
+//
+//import android.os.Bundle;
+//import android.view.View;
+//import android.widget.Button;
+//import android.widget.EditText;
+//
+//import androidx.appcompat.app.AppCompatActivity;
+//
+//public class MainActivity extends AppCompatActivity {
+//
+//    Button b1,b2,b3,b4,b5,b6,b7,b8,b9,b0;
+//    Button bdot,bcl,bplus,bminus,bmulti,bdiv,beql;
+//
+//    EditText ET_Result;
+//
+//    Float v1, v2;
+//
+//    Boolean add = false, sub = false;
+//    Boolean multi = false, div = false;
+//
+//    @Override
+//    protected void onCreate(Bundle savedInstanceState) {
+//        super.onCreate(savedInstanceState);
+//        setContentView(R.layout.activity_main);
+//
+//        // Connecting buttons with XML
+//        b1 = findViewById(R.id.b1);
+//        b2 = findViewById(R.id.b2);
+//        b3 = findViewById(R.id.b3);
+//        b4 = findViewById(R.id.b4);
+//        b5 = findViewById(R.id.b5);
+//        b6 = findViewById(R.id.b6);
+//        b7 = findViewById(R.id.b7);
+//        b8 = findViewById(R.id.b8);
+//        b9 = findViewById(R.id.b9);
+//        b0 = findViewById(R.id.b0);
+//
+//        bdot = findViewById(R.id.bdot);
+//        bcl = findViewById(R.id.bcl);
+//
+//        bplus = findViewById(R.id.bplus);
+//        bminus = findViewById(R.id.bminus);
+//        bmulti = findViewById(R.id.bmulti);
+//        bdiv = findViewById(R.id.bdiv);
+//        beql = findViewById(R.id.beql);
+//
+//        ET_Result = findViewById(R.id.ET_Result);
+//
+//        // Number buttons
+//        b1.setOnClickListener(v -> ET_Result.append("1"));
+//        b2.setOnClickListener(v -> ET_Result.append("2"));
+//        b3.setOnClickListener(v -> ET_Result.append("3"));
+//        b4.setOnClickListener(v -> ET_Result.append("4"));
+//        b5.setOnClickListener(v -> ET_Result.append("5"));
+//        b6.setOnClickListener(v -> ET_Result.append("6"));
+//        b7.setOnClickListener(v -> ET_Result.append("7"));
+//        b8.setOnClickListener(v -> ET_Result.append("8"));
+//        b9.setOnClickListener(v -> ET_Result.append("9"));
+//        b0.setOnClickListener(v -> ET_Result.append("0"));
+//
+//        // Decimal button
+//        bdot.setOnClickListener(v -> {
+//            if (!ET_Result.getText().toString().contains(".")) {
+//                ET_Result.append(".");
+//            }
+//        });
+//
+//        // Clear button
+//        bcl.setOnClickListener(v -> {
+//            ET_Result.setText("");
+//            add = sub = multi = div = false;
+//        });
+//
+//        // Addition
+//        bplus.setOnClickListener(v -> {
+//            v1 = Float.parseFloat(ET_Result.getText().toString());
+//            add = true;
+//            ET_Result.setText("");
+//        });
+//
+//        // Subtraction
+//        bminus.setOnClickListener(v -> {
+//            v1 = Float.parseFloat(ET_Result.getText().toString());
+//            sub = true;
+//            ET_Result.setText("");
+//        });
+//
+//        // Multiplication
+//        bmulti.setOnClickListener(v -> {
+//            v1 = Float.parseFloat(ET_Result.getText().toString());
+//            multi = true;
+//            ET_Result.setText("");
+//        });
+//
+//        // Division
+//        bdiv.setOnClickListener(v -> {
+//            v1 = Float.parseFloat(ET_Result.getText().toString());
+//            div = true;
+//            ET_Result.setText("");
+//        });
+//
+//        // Equal button
+//        beql.setOnClickListener(v -> {
+//
+//            v2 = Float.parseFloat(ET_Result.getText().toString());
+//
+//            if (add) {
+//                ET_Result.setText(String.valueOf(v1 + v2));
+//                add = false;
+//            }
+//
+//            if (sub) {
+//                ET_Result.setText(String.valueOf(v1 - v2));
+//                sub = false;
+//            }
+//
+//            if (multi) {
+//                ET_Result.setText(String.valueOf(v1 * v2));
+//                multi = false;
+//            }
+//
+//            if (div) {
+//                if (v2 != 0) {
+//                    ET_Result.setText(String.valueOf(v1 / v2));
+//                } else {
+//                    ET_Result.setText("Cannot divide by zero");
+//                }
+//                div = false;
+//            }
+//        });
+//    }
+//}
